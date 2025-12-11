@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Starswept Beacon</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="animated-bg">
+    <div class="bg-gradient"></div>
+    <canvas id="particles-canvas"></canvas>
+  </div>
+
+  <!-- HOME PAGE -->
+  <div id="home-page" class="page active">
+    <button class="login-btn-top" id="home-login-btn">Log In</button>
+    
+    <div class="profile-section" id="profile-section" style="display: none;">
+      <button class="profile-btn" id="profile-btn">
+        <span class="profile-avatar">👤</span>
+        <span class="profile-name" id="profile-name">User</span>
+      </button>
+      <div class="profile-dropdown" id="profile-dropdown">
+        <a href="#" class="profile-dropdown-item" id="settings-link">⚙️ Settings</a>
+        <a href="#" class="profile-dropdown-item" id="logout-link">🚪 Logout</a>
+      </div>
+    </div>
+
+    <div class="home-content">
+      <div class="home-hero">
+        <div class="main-logo-section">
+          <div class="main-star-logo">
+            <span class="main-star-icon">★</span>
+            <div class="main-star-glow"></div>
+          </div>
+          <h1 class="main-logo-text">Starswept Beacon</h1>
+          <h2 class="main-subtitle">
+            <span class="subtitle-line">hello,</span>
+            <span class="subtitle-line">i'm a creative developer</span>
+            <span class="subtitle-line">& designer</span>
+          </h2>
+        </div>
+        <div class="home-buttons">
+          <button class="btn btn-primary btn-lg" id="portfolio-btn">Explore my Work</button>
+          <button class="btn btn-secondary btn-lg" id="linktree-btn">Profile Portal</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PORTFOLIO PAGE -->
+  <div id="portfolio-page" class="page">
+    <nav class="navbar">
+      <div class="nav-brand">
+        <div class="logo-container">    
+          <div class="star-logo">
+            <span class="star-icon">★</span>
+            <div class="star-glow"></div>
+          </div>
+          <span class="logo-text">Starswept Beacon</span>
+        </div>
+      </div>
+      <button class="back-btn" id="back-from-portfolio">← back home</button>
+    </nav>
+
+    <div class="container">
+    </div>
+  </div>
+
+  <!-- LINKTREE PAGE -->
+  <div id="linktree-page" class="page">
+    <nav class="navbar">
+      <div class="nav-brand">
+        <div class="logo-container">
+          <div class="star-logo">
+            <span class="star-icon">★</span>
+            <div class="star-glow"></div>
+          </div>
+          <span class="logo-text">Starswept Beacon</span>
+        </div>
+      </div>
+      <button class="back-btn" id="back-from-linktree">← back home</button>
+    </nav>
+
+    <div class="linktree-content">
+      <div class="linktree-container">
+        <div class="linktree-profile">
+          <div class="linktree-avatar">
+            <span class="avatar-icon">👤</span>
+          </div>
+          <h1 class="linktree-name">Starswept Beacon</h1>
+          <p class="linktree-bio">creative developer & designer</p>
+        </div>
+
+        <div class="linktree-links">
+          <a href="#" class="linktree-link">
+            <span class="link-icon">💼</span>
+            <span class="link-text">Portfolio</span>
+          </a>
+          <a href="#" class="linktree-link">
+            <span class="link-icon">🐙</span>
+            <span class="link-text">GitHub</span>
+          </a>
+          <a href="#" class="linktree-link">
+            <span class="link-icon">💻</span>
+            <span class="link-text">LinkedIn</span>
+          </a>
+          <a href="#" class="linktree-link">
+            <span class="link-icon">🐦</span>
+            <span class="link-text">Twitter</span>
+          </a>
+          <a href="#" class="linktree-link">
+            <span class="link-icon">📧</span>
+            <span class="link-text">Email</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LOGIN PAGE -->
+  <div id="login-page" class="page">
+    <div class="login-container">
+      <button class="login-close-btn" id="close-login-btn">✕</button>
+      <div class="login-content">
+        <div class="login-header">
+          <div class="login-logo-icon">★</div>
+          <h1 class="login-title">Starswept Beacon</h1>
+          <p class="login-subtitle">Enter your cosmos</p>
+        </div>
+
+        <div class="login-tabs">
+          <button class="login-tab active" data-tab="sign-in">Sign In</button>
+          <button class="login-tab" data-tab="sign-up">Sign Up</button>
+        </div>
+
+        <!-- Sign In Form -->
+        <form class="login-form active" id="sign-in-form">
+          <div class="form-group">
+            <label for="signin-email">Email</label>
+            <input type="email" id="signin-email" placeholder="your email" required>
+          </div>
+          <div class="form-group">
+            <label for="signin-password">Password</label>
+            <input type="password" id="signin-password" placeholder="your password" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Sign In</button>
+          <a href="#" class="login-forgot">Forgot password?</a>
+        </form>
+
+        <!-- Sign Up Form -->
+        <form class="login-form" id="sign-up-form">
+          <div class="form-group">
+            <label for="signup-name">Full Name</label>
+            <input type="text" id="signup-name" placeholder="your name" required>
+          </div>
+          <div class="form-group">
+            <label for="signup-email">Email</label>
+            <input type="email" id="signup-email" placeholder="your email" required>
+          </div>
+          <div class="form-group">
+            <label for="signup-password">Password</label>
+            <input type="password" id="signup-password" placeholder="create a password" required>
+          </div>
+          <div class="form-group">
+            <label for="signup-confirm">Confirm Password</label>
+            <input type="password" id="signup-confirm" placeholder="confirm password" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
